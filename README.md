@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm SeasonCake 👋
 
-<!--
-**SeasonCake/SeasonCake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transitioning into **Data / AI Engineering** after a career in EHS (Environmental Health & Safety), where I built data pipelines, automation scripts, and analytics dashboards for industrial operations.
 
-Here are some ideas to get you started:
+🎯 **Current focus**: LLM agents, skill-based assistant architecture, and engineering-first AI tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔭 Active projects
+
+- 🤖 [**openclaw-discord-bot**](https://github.com/SeasonCake/openclaw-discord-bot) — Personal AI assistant on OpenClaw + DeepSeek + Discord. Custom Python skills: automated EDA (`csv_analyzer`) and a 5-AI sealed-bid auction game (`auction_king`).
+
+#### 🧰 Working with
+
+`Python` · `pandas` · `LLM / Prompt Engineering` · `DeepSeek API` · `Discord API` · `OpenClaw` · `pytest` · `PowerShell` · `Node.js`
+
+#### 📚 Previously
+
+- **EHS data systems** (2020–2025): Built risk-monitoring dashboards, contractor-onboarding automation, and compliance analytics for industrial sites.
+- **Data analytics credentials**: SpaceX Falcon 9 landing prediction (Capstone 90/77), Meta Data Analytics Capstone (51k rows).
+
+#### 📫 Reach me
+
+qilindage@gmail.com · [LinkedIn](www.linkedin.com/in/qilin-zheng-1a2037363)

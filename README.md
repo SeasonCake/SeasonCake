@@ -23,6 +23,10 @@ and turning lessons from real products into reusable open-source software.
   open-source Windows toolbox for *Lost Castle 2*: customizable input overlay,
   foreground-only macros, versioned combat-event contracts, an external combat HUD,
   and a managed MOD workflow.
+- [**multi-model-collab-skills**](https://github.com/SeasonCake/multi-model-collab-skills) —
+  Portable Agent Skills for multi-model collaboration, two-stage blind peer review,
+  and lean rule governance (drop-in skills + interactive workshop skill), grounded in
+  anonymized field logs and public multi-agent research.
 - [**evidence-first-agent-skills**](https://github.com/SeasonCake/evidence-first-agent-skills) —
   Four explicit Codex skills for architecture surveys, claim verification, CLI
   contract review, and fresh-agent compatibility, extracted from real maintenance and
